@@ -3,31 +3,37 @@
   "company": "Chase Studios",
   "slogan": "Every Genre. No Limits.",
   "canonicalUrl": "https://chase-studios.org/",
+  "favicons": {
+    "icon32": "assets/branding/favicon-32x32.png",
+    "icon192": "assets/branding/favicon-192x192.png",
+    "appleTouchIcon": "assets/branding/apple-touch-icon.png"
+  },
   "primaryIdentities": {
     "corporate": {
       "name": "Shield and Sword",
-      "status": "fallback_existing",
-      "webp": null,
-      "svg": "assets/branding/chase-studios-shield.svg",
-      "compositeShowcase": "assets/branding/webp/chase-the-fox.webp",
-      "notes": "Standalone new corporate Shield and Sword file was not supplied separately; the new Shield and Sword appears in the supplied chase-the-fox composite artwork, and the existing Shield and Sword SVG is retained as the standalone corporate emblem and favicon."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-studios-shield.png",
+      "webp": "assets/branding/webp/chase-studios-shield.webp",
+      "width": 1254,
+      "height": 1254,
+      "transparent": false
     },
     "technology": {
       "name": "Chase Star",
       "status": "assigned",
       "original": "assets/branding/originals/chase-star.png",
       "webp": "assets/branding/webp/chase-star.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "transparent": true
     },
     "mascot": {
       "name": "Chase the Fox",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-the-fox.jpg",
+      "original": "assets/branding/originals/chase-the-fox.png",
       "webp": "assets/branding/webp/chase-the-fox.webp",
-      "width": 1024,
-      "height": 1024,
+      "width": 1254,
+      "height": 1254,
       "transparent": false
     }
   },
@@ -35,14 +41,13 @@
     "chase-studios": {
       "name": "Chase Studios",
       "division": "Corporate Identity",
-      "emblemLabel": "Shield and Sword",
-      "status": "fallback_existing",
-      "original": null,
-      "webp": null,
-      "svg": "assets/branding/chase-studios-shield.svg",
-      "compositeShowcase": "assets/branding/webp/chase-the-fox.webp",
-      "alt": "Chase Studios corporate Shield and Sword emblem",
-      "notes": "Standalone new Shield and Sword file missing; existing Shield and Sword SVG retained while new Shield and Sword is displayed in Chase the Fox composite artwork."
+      "emblemLabel": "New corporate Shield and Sword",
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-studios-shield.png",
+      "webp": "assets/branding/webp/chase-studios-shield.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Chase Studios official corporate Shield and Sword emblem — Every Genre. No Limits."
     },
     "chase-technology": {
       "name": "Chase Technology",
@@ -51,8 +56,8 @@
       "status": "assigned",
       "original": "assets/branding/originals/chase-star.png",
       "webp": "assets/branding/webp/chase-star.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Star official technology emblem representing Chase Studios operating systems and devices"
     },
     "chase-the-fox": {
@@ -60,10 +65,10 @@
       "division": "Corporate Identity",
       "emblemLabel": "Supplied mascot artwork",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-the-fox.jpg",
+      "original": "assets/branding/originals/chase-the-fox.png",
       "webp": "assets/branding/webp/chase-the-fox.webp",
-      "width": 1024,
-      "height": 1024,
+      "width": 1254,
+      "height": 1254,
       "alt": "Chase the Fox mascot in a black hoodie with purple markings, purple eyes, and the Chase Studios Shield and Sword emblem"
     },
     "chasedroid": {
@@ -73,20 +78,20 @@
       "status": "assigned",
       "original": "assets/branding/originals/chase-star.png",
       "webp": "assets/branding/webp/chase-star.webp",
-      "width": 1024,
-      "height": 682,
-      "alt": "Chase Star emblem for ChaseDroid custom Android experience on Google Pixel"
+      "width": 1536,
+      "height": 1024,
+      "alt": "Chase Star emblem for ChaseDroid custom Android software on Google Pixel"
     },
     "chasedroid-lite": {
       "name": "ChaseDroid Lite",
       "division": "Operating Systems and Technology",
-      "emblemLabel": "Chase Star",
+      "emblemLabel": "Approved ChaseDroid Lite emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-star.png",
-      "webp": "assets/branding/webp/chase-star.webp",
-      "width": 1024,
-      "height": 682,
-      "alt": "Chase Star emblem for ChaseDroid Lite launcher prototype"
+      "original": "assets/branding/originals/chasedroid-lite.png",
+      "webp": "assets/branding/webp/chasedroid-lite.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "ChaseDroid Lite metallic silver and purple Android emblem with Chase Star core"
     },
     "chase-os": {
       "name": "ChaseOS",
@@ -95,8 +100,8 @@
       "status": "assigned",
       "original": "assets/branding/originals/chase-os.png",
       "webp": "assets/branding/webp/chase-os.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "ChaseOS metallic silver and electric violet emblem"
     },
     "chase-core": {
@@ -104,41 +109,43 @@
       "division": "Operating Systems and Technology",
       "emblemLabel": "Approved ChaseCore emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-core.jpg",
+      "original": "assets/branding/originals/chase-core.png",
       "webp": "assets/branding/webp/chase-core.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "ChaseCore Linux desktop operating system emblem with silver gear and Chase Star core"
     },
     "chase-wireless": {
       "name": "Chase Wireless",
       "division": "Connected Services",
       "emblemLabel": "Approved Wireless emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase Wireless emblem pending supply",
-      "notes": "Approved Wireless emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-wireless.png",
+      "webp": "assets/branding/webp/chase-wireless.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Chase Wireless emblem with signal tower, globe, and Chase Star"
     },
     "chase-update-services": {
       "name": "Chase Update Services",
       "division": "Operating Systems and Technology",
       "emblemLabel": "Approved Update Services emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase Update Services emblem pending supply",
-      "notes": "Approved Update Services emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-update-services.png",
+      "webp": "assets/branding/webp/chase-update-services.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Chase Update Services metallic gear and download emblem"
     },
     "chase-device-manager": {
       "name": "Chase Device Manager",
       "division": "Operating Systems and Technology",
       "emblemLabel": "Approved Device Manager emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-device-manager.jpg",
+      "original": "assets/branding/originals/chase-device-manager.png",
       "webp": "assets/branding/webp/chase-device-manager.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Device Manager emblem showing USB-connected Pixel device and diagnostic wrench"
     },
     "chase-security": {
@@ -146,10 +153,10 @@
       "division": "Connected Services",
       "emblemLabel": "Approved Security emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-security.jpg",
+      "original": "assets/branding/originals/chase-security.png",
       "webp": "assets/branding/webp/chase-security.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Security silver and purple shield emblem with padlock and Chase the Fox silhouette"
     },
     "chase-forge": {
@@ -157,10 +164,10 @@
       "division": "Internal Studio Technology",
       "emblemLabel": "Approved Forge emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-forge.jpg",
+      "original": "assets/branding/originals/chase-forge.png",
       "webp": "assets/branding/webp/chase-forge.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Forge internal development AI emblem"
     },
     "jarvis": {
@@ -168,51 +175,54 @@
       "division": "Internal Studio Technology",
       "emblemLabel": "Approved purple JARVIS emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/jarvis.jpg",
+      "original": "assets/branding/originals/jarvis.png",
       "webp": "assets/branding/webp/jarvis.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase JARVIS purple personal AI assistant emblem"
     },
     "roleripple": {
       "name": "RoleRipple",
       "division": "Software and Entertainment",
       "emblemLabel": "Approved RoleRipple emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "RoleRipple emblem pending supply",
-      "notes": "Approved RoleRipple emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/roleripple.png",
+      "webp": "assets/branding/webp/roleripple.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "RoleRipple emblem depicting worlds, characters, stories, and community"
     },
     "roleripple-image-vault": {
       "name": "RoleRipple Image Vault",
       "division": "Software and Entertainment",
-      "emblemLabel": "Reuse RoleRipple emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "RoleRipple Image Vault emblem pending RoleRipple emblem supply",
-      "notes": "Reuses RoleRipple emblem, which was not supplied; no substitute emblem used."
+      "emblemLabel": "Approved RoleRipple Image Vault emblem",
+      "status": "assigned",
+      "original": "assets/branding/originals/roleripple-image-vault.png",
+      "webp": "assets/branding/webp/roleripple-image-vault.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "RoleRipple Image Vault emblem with metallic vault door, gallery frames, and padlock shield"
     },
     "ripplememory": {
       "name": "RippleMemory",
       "division": "Software and Entertainment",
-      "emblemLabel": "Reuse RoleRipple emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "RippleMemory emblem pending RoleRipple emblem supply",
-      "notes": "Reuses RoleRipple emblem, which was not supplied; no substitute emblem used."
+      "emblemLabel": "Approved RippleMemory emblem",
+      "status": "assigned",
+      "original": "assets/branding/originals/ripplememory.png",
+      "webp": "assets/branding/webp/ripplememory.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "RippleMemory emblem with purple glowing heart ribbon and photo memories"
     },
     "chase-mail": {
       "name": "Chase Mail",
       "division": "Software and Entertainment",
       "emblemLabel": "Approved Mail emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-mail.jpg",
+      "original": "assets/branding/originals/chase-mail.png",
       "webp": "assets/branding/webp/chase-mail.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Mail emblem with metallic envelope and Chase Star seal"
     },
     "chase-nexus": {
@@ -220,21 +230,22 @@
       "division": "Software and Entertainment",
       "emblemLabel": "Approved Nexus emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-nexus.jpg",
+      "original": "assets/branding/originals/chase-nexus.png",
       "webp": "assets/branding/webp/chase-nexus.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Nexus emblem with metallic fox crest and cyan-violet chat nodes"
     },
     "chase-tv": {
       "name": "Chase TV",
       "division": "Software and Entertainment",
       "emblemLabel": "Approved TV emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase TV emblem pending supply",
-      "notes": "Approved TV emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-tv.png",
+      "webp": "assets/branding/webp/chase-tv.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Chase TV emblem with clapperboard display, controller, popcorn, and Chase Star"
     },
     "chase-gives": {
       "name": "Chase Gives",
@@ -243,8 +254,8 @@
       "status": "assigned",
       "original": "assets/branding/originals/chase-gives.png",
       "webp": "assets/branding/webp/chase-gives.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Gives emblem showing Chase the Fox holding a glowing heart and 20 percent of profits to charity"
     },
     "chase-plus": {
@@ -252,10 +263,10 @@
       "division": "Connected Services",
       "emblemLabel": "Approved Chase+ emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-plus.jpg",
+      "original": "assets/branding/originals/chase-plus.png",
       "webp": "assets/branding/webp/chase-plus.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase+ Premium Membership gold and purple emblem"
     },
     "chase-backstage": {
@@ -263,10 +274,10 @@
       "division": "Internal Studio Technology",
       "emblemLabel": "Approved Backstage emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-backstage.jpg",
+      "original": "assets/branding/originals/chase-backstage.png",
       "webp": "assets/branding/webp/chase-backstage.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Studios Backstage creator and broadcast toolkit emblem"
     },
     "chase-cloud": {
@@ -274,10 +285,10 @@
       "division": "Connected Services",
       "emblemLabel": "Approved Cloud emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-cloud.jpg",
+      "original": "assets/branding/originals/chase-cloud.png",
       "webp": "assets/branding/webp/chase-cloud.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Cloud storage, backups, and sync emblem"
     },
     "chase-accounts": {
@@ -285,51 +296,55 @@
       "division": "Connected Services",
       "emblemLabel": "Approved Accounts emblem",
       "status": "assigned",
-      "original": "assets/branding/originals/chase-accounts.jpg",
+      "original": "assets/branding/originals/chase-accounts.png",
       "webp": "assets/branding/webp/chase-accounts.webp",
-      "width": 1024,
-      "height": 682,
+      "width": 1536,
+      "height": 1024,
       "alt": "Chase Accounts emblem reading One Account, All Your Chase Services"
     },
     "chase-store": {
       "name": "Chase Store",
       "division": "Connected Services",
       "emblemLabel": "Approved Store emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase Store emblem pending supply",
-      "notes": "Approved Store emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-store.png",
+      "webp": "assets/branding/webp/chase-store.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Chase Store emblem featuring Chase the Fox, shopping bag, cart, and apps, games, devices, merch icons"
     },
     "chase-support": {
       "name": "Chase Support",
       "division": "Connected Services",
       "emblemLabel": "Latest approved Support emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase Support emblem pending supply",
-      "notes": "Latest approved Support emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-support.png",
+      "webp": "assets/branding/webp/chase-support.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": "Chase Support emblem with silver headset, chat bubble, and Chase Star"
     },
     "chase-connect": {
       "name": "Chase Connect",
       "division": "Connected Services",
       "emblemLabel": "Existing approved Connect emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase Connect emblem pending supply",
-      "notes": "Existing approved Connect emblem was not present in repository or supplied uploads; do not redesign."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-connect.png",
+      "webp": "assets/branding/webp/chase-connect.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Chase Connect emblem with metallic chat bubbles and purple network sphere"
     },
     "chase-wallet": {
       "name": "Chase Wallet",
       "division": "Connected Services",
       "emblemLabel": "Approved purple Wallet emblem",
-      "status": "missing",
-      "original": null,
-      "webp": null,
-      "alt": "Chase Wallet emblem pending supply",
-      "notes": "Approved purple Wallet emblem was not supplied; no substitute emblem used."
+      "status": "assigned",
+      "original": "assets/branding/originals/chase-wallet.png",
+      "webp": "assets/branding/webp/chase-wallet.webp",
+      "width": 1254,
+      "height": 1254,
+      "alt": "Chase Wallet purple and silver shield emblem featuring a leather wallet and Chase Star"
     },
     "chase-games": {
       "name": "Chase Games",
@@ -339,7 +354,7 @@
       "original": null,
       "webp": null,
       "alt": "Chase Games emblem pending supply",
-      "notes": "Approved Gaming emblem was not supplied; no substitute emblem used."
+      "notes": "Approved Gaming emblem was not included in chase studios emblems.zip; no substitute emblem used."
     }
   }
 }
