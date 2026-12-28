@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sign in with Chase Studios</title>
+<style>
+  body{margin:0;background:#0b0814;color:#eee;font:16px system-ui,sans-serif}
+  main{max-width:400px;margin:48px auto;padding:24px;display:grid;gap:12px}
+  form{display:grid;gap:12px}
+  input,button{font:inherit;padding:12px;border-radius:8px;border:1px solid #6d4bb5}
+  input{background:#140b22;color:#fff}
+  button{background:#7c3aed;color:#fff;cursor:pointer}
+  button.quiet{background:#3f3654}
+  [hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>Sign in with Chase Studios</h1>
+  <p id="note" role="status">Checking&hellip;</p>
+  <form id="sign-in" hidden>
+    <input id="email" type="email" autocomplete="username" placeholder="Email address" required>
+    <input id="password" type="password" autocomplete="current-password" placeholder="Password" required>
+    <button type="submit">Sign in</button>
+  </form>
+  <div id="ask" hidden>
+    <p><strong id="app"></strong> wants to know who you are: your account ID and email address. You are signed in as <strong id="who"></strong>.</p>
+    <button id="yes" type="button">Continue</button>
+    <button id="no" type="button" class="quiet">Cancel</button>
+  </div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  // The public "anon" key, the same one the home page uses. Access is decided by the server's rules.
+  const client = window.supabase.createClient("https://rvetucuqburqnrgoatui.supabase.co", "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InJ2ZXR1Y3VxYnVycW5yZ29hdHVpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODgyOTMyOTcsImV4cCI6MjEwMzg2OTI5N30.Q3g0deWdLd8b0oczpDd1gwdRcTm2xJ_RBhjhtCgm19g");
+  const id = new URLSearchParams(location.search).get("authorization_id");
+  const show = (text, part) => {
+    $("note").textContent = text;
+    $("sign-in").hidden = part !== "sign-in";
+    $("ask").hidden = part !== "ask";
+  };
+  const leave = url => { show("Returning to the app\u2026"); location.assign(url); };
+
+  async function load() {
+    const { data: who } = await client.auth.getUser();
+    if (!who.user) return show("", "sign-in");
+    const { data, error } = await client.auth.oauth.getAuthorizationDetails(id);
+    if (error || !data) return show(error ? error.message : "That request has expired. Start again from the app.");
+    // Already approved before: the answer is only the address to return to.
+    if (!data.client && data.redirect_url) return leave(data.redirect_url);
+    $("app").textContent = (data.client && data.client.name) || "An application";
+    $("who").textContent = who.user.email;
+    show("", "ask");
+  }
+
+  async function answer(approve) {
+    const oauth = client.auth.oauth;
+    const { data, error } = approve ? await oauth.approveAuthorization(id) : await oauth.denyAuthorization(id);
+    if (error || !data) return show(error ? error.message : "That did not work. Start again from the app.");
+    leave(data.redirect_url);
+  }
+
+  $("sign-in").addEventListener("submit", async event => {
+    event.preventDefault();
+    const { error } = await client.auth.signInWithPassword({ email: $("email").value, password: $("password").value });
+    $("password").value = "";
+    if (error) return show(error.message, "sign-in");
+    await load();
+  });
+  $("yes").addEventListener("click", () => answer(true));
+  $("no").addEventListener("click", () => answer(false));
+
+  if (!id) show("Open this page from the app you are signing in to.");
+  else load().catch(e => show(e.message));
+})();
+</script>
+</body>
+</html>
